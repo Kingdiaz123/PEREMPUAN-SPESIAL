@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk shaima, Selamanya</title>
+<script src="https://cdn.tailwindcss.com"></script>
+
+<style>
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background: linear-gradient(135deg,#ffe4ec,#ffd6e7,#ffc2da);
+  font-family: serif;
+}
+
+/* Page System */
+.page {
+  position: absolute;
+  inset: 0;
+  padding-top: 100px;
+  opacity: 0;
+  transform: translateY(40px) scale(0.98);
+  transition: 
+    opacity 0.8s cubic-bezier(0.22,1,0.36,1),
+    transform 1s cubic-bezier(0.22,1,0.36,1);
+  pointer-events: none;
+}
+
+.page.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+/* Floating particles */
+.particle {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  background: rgba(255,255,255,0.7);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+
+<body class="text-gray-800 relative min-h-screen">
+
+<!-- Navbar -->
+<nav class="fixed top-0 w-full bg-white/60 backdrop-blur-lg shadow-md z-50">
+  <div class="max-w-6xl mx-auto flex justify-between items-center p-4">
+    <h1 class="text-xl font-bold text-rose-600">Perempuan spesial</h1>
+    <div class="space-x-6 font-medium">
+      <button onclick="goToPage('home')" class="navBtn hover:text-rose-600">Home</button>
+      <button onclick="goToPage('about')" class="navBtn hover:text-rose-600">Tentang Dia</button>
+      <button onclick="goToPage('food')" class="navBtn hover:text-rose-600">Makanan Favorite</button>
+      <button onclick="goToPage('gallery')" class="navBtn hover:text-rose-600">Galeri foto indah</button>
+    </div>
+  </div>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="page active flex flex-col justify-center items-center text-center px-6">
+  <h2 class="text-5xl md:text-6xl font-bold text-rose-600 mb-6">
+    Shaima segalanya
+  </h2>
+  <p class="max-w-2xl text-lg text-gray-700">
+    Bukan sekadar seseorang.  
+    kamu adalah perempuan yang begitu indah,dan bahkan itulah alasan kenapa bintang sedikit di langit, karna ada kami yang begitu cantik. Semangat ya untuk menjalani hari hari dede, doa terbaik selalu untuk dede, dede cantik, indah dan sempurna, jadi pribadi yang lebih baik lagi ya cantik
+  </p>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="page max-w-6xl mx-auto px-6">
+  <div class="grid md:grid-cols-2 gap-10 items-center">
+    <!-- Elegant Frame -->
+    <div class="flex justify-center">
+      <div class="relative p-4 bg-white/40 backdrop-blur-lg rounded-[40px] shadow-2xl border border-white/50">
+
+        <!-- Inner decorative border -->
+        <div class="rounded-[30px] border-4 border-rose-200 p-2 bg-white shadow-inner">
+
+          <!-- Photo container -->
+          <div class="w-[280px] h-[380px] md:w-[320px] md:h-[420px] overflow-hidden rounded-[24px] bg-rose-100 flex items-center justify-center">
+
+            <!-- GANTI FOTO DI SINI -->
+            <img 
+              src="foto/shaima.jpeg"
+              alt="Foto Dia"
+              class="w-full h-full object-cover transition duration-700 hover:scale-105"
+            >
+
+          </div>
+        </div>
+
+        <!-- Floating Accent -->
+        <div class="absolute -top-4 -right-4 w-16 h-16 bg-rose-300/40 blur-2xl rounded-full"></div>
+      </div>
+    </div>
+    <div>
+      <h2 class="text-4xl font-bold text-rose-600 mb-6">siapa dia</h2>
+      <p class="leading-relaxed mb-6">
+        shaima, atau yang sering ku panggil dede, ia adalah perempuan yang begitu sempurna, begitu unik indah dan bagaimana dia selalu cantik di setiap saat, dan inilah sedikkit tentang dia
+      </p>
+
+      <div class="space-y-3">
+        <div><strong>Nama:</strong> shaima Nazullatul Zahirah</div>
+        <div><strong>Tanggal Lahir:</strong> 08 juli 2011</div>
+        <div><strong>Hobi:</strong> mendengarkan musik, memasak, membaca, melukkis, jajan</div>
+        <div><strong>Karakter:</strong> Dewasa, lucu, penuh kasih, cantik, sempurna dan banyak hal indah lainnya</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOD -->
+<section id="food" class="page max-w-6xl mx-auto px-6">
+  <h2 class="text-4xl font-bold text-center text-rose-600 mb-12">
+    makanan Favoritnya
+  </h2>
+
+  <div class="grid md:grid-cols-3 gap-8">
+    <div class="bg-white rounded-2xl shadow-xl p-6 hover:scale-105 transition duration-500">
+      <img src="foto/coklat.jpg" class="rounded-xl mb-4">
+      <h3 class="font-bold text-xl mb-2">coklat</h3>
+      <p>Karena manis selalu identik dengannya.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-xl p-6 hover:scale-105 transition duration-500">
+      <img src="foto/matcha.jpg" class="rounded-xl mb-4">
+      <h3 class="font-bold text-xl mb-2">matcha</h3>
+      <p>Menjadi teman cerita dan mimpi-mimpi panjang.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-xl p-6 hover:scale-105 transition duration-500">
+      <img src="foto/kopi.jpg" class="rounded-xl mb-4">
+      <h3 class="font-bold text-xl mb-2">kopi</h3>
+      <p>Karena sederhana tapi elegan, cocok untuk dede.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-xl p-6 hover:scale-105 transition duration-500">
+      <img src="foto/sushi.jpg" class="rounded-xl mb-4">
+      <h3 class="font-bold text-xl mb-2">sushi</h3>
+      <p>Dede sedrhana namun mewah, sama seperti sushi.</p>
+     </div>
+
+     <div class="bg-white rounded-2xl shadow-xl p-6 hover:scale-105 transition duration-500">
+      <img src="foto/susu.jpg" class="rounded-xl mb-4">
+      <h3 class="font-bold text-xl mb-2">susu</h3>
+      <p>Dede suka sekali ultramik strawberry dan juga sebagai tanda bahwa dede manis.</p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-xl p-6 hover:scale-105 transition duration-500">
+      <img src="foto/seblak.jpg" class="rounded-xl mb-4">
+      <h3 class="font-bold text-xl mb-2">seblak</h3>
+      <p>Dede adalah orang ynng membuat hangat,seperti juga seblak dikala hujan.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="page max-w-6xl mx-auto px-6">
+  <h2 class="text-4xl font-bold text-center text-rose-600 mb-12">
+    FOTO PEREMPPUAN SEMPURNA
+  </h2>
+
+  <p class="text-4xl font-bold text-center text-rose-600 mb-12">
+    foto indah seorang bidadari yang cantik indah dan begitu sempurna.
+  </p>
+
+
+  <div class="columns-1 md:columns-3 gap-6 space-y-6">
+    <img class="rounded-2xl shadow-lg" src="foto/cantik.jpeg">
+    <img class="rounded-2xl shadow-lg" src="foto/cantik 2.jpeg">
+    <img class="rounded-2xl shadow-lg" src="foto/cantik3.jpeg">
+    <img class="rounded-2xl shadow-lg" src="foto/cantik4.jpeg">
+    <img class="rounded-2xl shadow-lg" src="foto/cantik5.jpeg">
+    <img class="rounded-2xl shadow-lg" src="foto/cantik7.jpeg">
+  </div>
+</section>
+    
+<script>
+// =========================
+// Page Transition System
+// =========================
+function goToPage(pageId) {
+  document.querySelectorAll(".page").forEach(page => {
+    page.classList.remove("active");
+  });
+
+  setTimeout(() => {
+    document.getElementById(pageId).classList.add("active");
+  }, 150);
+}
+
+// =========================
+// Floating Elegant Particles
+// =========================
+function createParticle() {
+  const particle = document.createElement("div");
+  particle.classList.add("particle");
+  particle.style.left = Math.random() * 100 + "vw";
+  particle.style.bottom = "-10px";
+  particle.style.animationDuration = (6 + Math.random() * 6) + "s";
+  document.body.appendChild(particle);
+
+  setTimeout(() => {
+    particle.remove();
+  }, 12000);
+}
+
+setInterval(createParticle, 600);
+
+// =========================
+// Smooth Scroll Feel
+// =========================
+let lastScroll = 0;
+window.addEventListener("scroll", () => {
+  const current = window.scrollY;
+  if (current > lastScroll) {
+    document.querySelector("nav").style.transform = "translateY(-100%)";
+  } else {
+    document.querySelector("nav").style.transform = "translateY(0)";
+  }
+  lastScroll = current;
+});
+</script>
+
+</body>
+</html>
